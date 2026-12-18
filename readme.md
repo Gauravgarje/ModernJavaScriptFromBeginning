@@ -21,7 +21,9 @@
 # CHAPTER 2: VARIABLES, DATA TYPES, METHODS
 
 > [01-variables-data-types/01-console](./01-variables-data-types/01-console/script.js)
+
 > [01-variables-data-types/02-comments-shortcuts](./01-variables-data-types/02-comments-shortcuts/script.js)
+
 > [01-variables-data-types/03-variables](./01-variables-data-types/03-variables/script.js)
 
 ## Primitive Data Types
@@ -55,4 +57,5 @@
   - Arrays | Functions | Objects
 
 > [01-variables-data-types/05-stack-heap](./01-variables-data-types/05-stack-heap/script.js)
+
 > [01-variables-data-types/06-type-conversion](./01-variables-data-types/06-type-conversion/script.js)
