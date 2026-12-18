@@ -59,3 +59,17 @@
 > [01-variables-data-types/05-stack-heap](./01-variables-data-types/05-stack-heap/script.js)
 
 > [01-variables-data-types/06-type-conversion](./01-variables-data-types/06-type-conversion/script.js)
+
+> [01-variables-data-types/07-operators](./01-variables-data-types/07-operators/script.js)
+
+> [01-variables-data-types/08-type-coercion](./01-variables-data-types/08-type-coercion/script.js)
+
+> [01-variables-data-types/09-strings](./01-variables-data-types/09-strings/script.js)
+
+> [01-variables-data-types/11-numbers](./01-variables-data-types/11-numbers/script.js)
+
+> [01-variables-data-types/12-math-object](./01-variables-data-types/12-math-object/script.js)
+
+> [01-variables-data-types/14-dates-and-times](./01-variables-data-types/14-dates-and-times/script.js)
+
+> [01-variables-data-types/15-date-object-methods](./01-variables-data-types/15-date-object-methods/script.js)
