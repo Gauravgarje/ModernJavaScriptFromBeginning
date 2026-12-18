@@ -20,6 +20,10 @@
 
 # CHAPTER 2: VARIABLES, DATA TYPES, METHODS
 
+- [01-variables-data-types\01-console](\01-variables-data-types\01-console\script.js)
+- [01-variables-data-types\02-comments-shortcuts](\01-variables-data-types\02-comments-shortcuts\script.js)
+- [01-variables-data-types\03-variables](\01-variables-data-types\03-variables\script.js)
+
 ## Primitive Data Types
 
 - String: Sequence of characters, must be in quotes or backticks
@@ -29,6 +33,8 @@
 - Undefined: variable not defined
 - Symbol: built in object whose constructor retursns a unique symbol
 - BigInt: numbers greater than "Number" type can handle
+
+- [01-variables-data-types\04-data-types](\01-variables-data-types\04-data-types\script.js)
 
 ## Reference Types (Objects)
 
@@ -44,4 +50,9 @@
 ## Data Types
 
 - Primitive Types: stored directly in STACK
+  - String | Number | Boolean | Null | Undefined | Symbol | BigInt
 - Reference Types: stored in HEAP
+  - Arrays | Functions | Objects
+
+- [01-variables-data-types\05-stack-heap](\01-variables-data-types\05-stack-heap\script.js)
+- [01-variables-data-types\06-type-conversion](\01-variables-data-types\06-type-conversion\script.js)
