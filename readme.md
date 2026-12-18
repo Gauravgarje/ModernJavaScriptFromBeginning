@@ -20,7 +20,7 @@
 
 # CHAPTER 2: VARIABLES, DATA TYPES, METHODS
 
-- [01-variables-data-types\01-console](\01-variables-data-types\01-console\script.js)
+- [01-variables-data-types\01-console](./01-variables-data-types/01-console/script.js)
 - [01-variables-data-types\02-comments-shortcuts](\01-variables-data-types\02-comments-shortcuts\script.js)
 - [01-variables-data-types\03-variables](\01-variables-data-types\03-variables\script.js)
 
