@@ -66,6 +66,10 @@
 
 > [01-variables-data-types/09-strings](./01-variables-data-types/09-strings/script.js)
 
+[CHALLENGE](./01-variables-data-types/10-capitalize-challenge/10-capitalize-challenge.md)
+
+> [01-variables-data-types/10-capitalize-challenge](./01-variables-data-types/10-capitalize-challenge/script.js)
+
 > [01-variables-data-types/11-numbers](./01-variables-data-types/11-numbers/script.js)
 
 > [01-variables-data-types/12-math-object](./01-variables-data-types/12-math-object/script.js)
@@ -73,3 +77,44 @@
 > [01-variables-data-types/14-dates-and-times](./01-variables-data-types/14-dates-and-times/script.js)
 
 > [01-variables-data-types/15-date-object-methods](./01-variables-data-types/15-date-object-methods/script.js)
+
+---
+
+# CHAPTER 3: ARRAYS AND OBJECTS
+
+> [02-arrays-and-objects/01-array-basics](./02-arrays-and-objects/01-array-basics/script.js)
+
+> [02-arrays-and-objects/02-array-methods](./02-arrays-and-objects/02-array-methods/script.js)
+
+> [02-arrays-and-objects/03-array-nesting-concat-spread](./02-arrays-and-objects/03-array-nesting-concat-spread/script.js)
+
+[CHALLENGE](./02-arrays-and-objects/04-array-challenge/04-array-challenges.md)
+
+> [02-arrays-and-objects/03-array-nesting-concat-spread](./02-arrays-and-objects/04-array-challenge/script.js)
+
+- OBJECT LITERAL: A common data structure that holds key/value pairs
+
+```java
+const person = {
+  name: 'Gaurav Garje',
+  age: 20,
+  location: 'Mumbai'
+}
+```
+
+> [02-arrays-and-objects/05-object-literals](./02-arrays-and-objects/05-object-literals/script.js)
+
+> [02-arrays-and-objects/06-object-spread-methods](./02-arrays-and-objects/06-object-spread-methods/script.js)
+
+> [02-arrays-and-objects/07-destructuring-naming](./02-arrays-and-objects/07-destructuring-naming/script.js)
+
+- API IN ACTION
+  - [Github API for getting first 20 users](https://api.github.com/users)
+  - [Github API for my own username](https://api.github.com/users/gauravgarje)
+  - [Github API for repos in my own username](https://api.github.com/users/gauravgarje/repos)
+
+> [02-arrays-and-objects/08-json-intro](./02-arrays-and-objects/08-json-intro/script.js)
+
+[CHALLENGE](./02-arrays-and-objects/09-object-challenge/09-object-challenge.md)
+
+> [02-arrays-and-objects/09-object-challenge](./02-arrays-and-objects/09-object-challenge/script.js)
