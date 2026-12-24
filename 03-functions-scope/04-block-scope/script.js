@@ -20,7 +20,7 @@ for (let i = 0; i <= 10; i++) {
 if (true) {
   const a = 500;
   let b = 600;
-  var c = 700;
+  var c = 700; // var is not block scoped
 }
 
 console.log(c);
@@ -33,8 +33,8 @@ function run() {
 
 run();
 
-// console.log(d);
+// console.log(d); // Reference error
 
 
 const foo = 1;
-var bar = 2; // Put on the window object
+var bar = 2; // var variable get's added into the window object

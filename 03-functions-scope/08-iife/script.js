@@ -1,4 +1,4 @@
-// IFFE Syntax (Has it's own scope and runs right away)
+// IIFE (Immediately Invoked Function Expression ) Syntax (Has it's own scope and runs right away)
 (function () {
   const user = 'John';
   console.log(user);
@@ -14,4 +14,5 @@
 // Named IIFE (Can only be called recursively)
 (function hello() {
   console.log('Hello');
+  // hello(); // CAUTION
 })();

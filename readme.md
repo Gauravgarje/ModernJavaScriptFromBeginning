@@ -118,3 +118,58 @@ const person = {
 [CHALLENGE](./02-arrays-and-objects/09-object-challenge/09-object-challenge.md)
 
 > [02-arrays-and-objects/09-object-challenge](./02-arrays-and-objects/09-object-challenge/script.js)
+
+---
+
+# CHAPTER 3: FUNCTIONS, SCOPE AND EXECUTION CONTEXT
+
+> [03-functions-scope/01-function-basics](./03-functions-scope/01-function-basics/script.js)
+
+> [03-functions-scope/02-params-arguments](./03-functions-scope/02-params-arguments/script.js)
+
+> [03-functions-scope/03-global-function-scope](./03-functions-scope/03-global-function-scope/script.js)
+
+> [03-functions-scope/04-block-scope](./03-functions-scope/04-block-scope/script.js)
+
+> [03-functions-scope/05-nested-scope](./03-functions-scope/05-nested-scope/script.js)
+
+> [03-functions-scope/06-declaration-vs-expression](./03-functions-scope/06-declaration-vs-expression/script.js)
+
+> [03-functions-scope/07-arrow-functions](./03-functions-scope/07-arrow-functions/script.js)
+
+> [03-functions-scope/08-iife](./03-functions-scope/08-iife/script.js)
+
+[CHALLENGE](./03-functions-scope/09-function-challenges/08-function-challenges.md)
+
+> [03-functions-scope/09-function-challenges](./03-functions-scope/09-function-challenges/script.js)
+
+## Execution Context
+
+- When you run any JavaScript, a special environment is created to handle the transformation and execution of code. This is called the **Execution Context**.
+- It contains currently running code and everything that aids in it's execution.
+- There is a _global execution context_ as well as a _function execution context_ for every function invoked.
+- JavaScript is _single threaded_ and _synchronous_.
+- Two phases when execution context is created:
+  - **MEMORY CREATION PHASE**
+    1. Create the global object (browser = window, Node.js = global)
+    2. Create the 'this' object and bind it to the global object.
+    3. Setup memory heap for storing variables and function references.
+    4. Store functions and variables in global execution context and set to "undefined".
+  - **EXECUTION PHASE**
+    1. Execution code line by line.
+    2. Create a new execution context for each function call.
+
+> [03-functions-scope/10-execution-context-in-action](./03-functions-scope/10-execution-context-in-action/script.js)
+
+## The Call Stack
+
+- Stack of functions to be executed
+- Manages _execution contexts_
+- Stacks are LIFO _last in first out_
+- At the bottom most position is _Global Execution Stack_
+
+> [03-functions-scope/11-call-stack](./03-functions-scope/11-call-stack/script.js)
+
+---
+
+# CHAPTER 4: LOGIC AND CONTROL FLOW
