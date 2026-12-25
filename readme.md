@@ -194,4 +194,30 @@ const person = {
 
 # CHAPTER 5: LOOPS AND HIGH ORDER ARRAY METHODS
 
-> [04-logic-control-flow/08-ternary-operator](.script.js)
+> [05-iteration-array-methods/01-for-loop](./05-iteration-array-methods/01-for-loop/script.js)
+
+> [05-iteration-array-methods/02-break-and-continue](./05-iteration-array-methods/02-break-and-continue/script.js)
+
+> [05-iteration-array-methods/03-while-do-while](./05-iteration-array-methods/03-while-do-while/script.js)
+
+[CHALLENGE](./05-iteration-array-methods/04-fizzbuzz-challenge/04-fizzbuzz-challenge.md)
+
+> [05-iteration-array-methods/04-fizzbuzz-challenge](./05-iteration-array-methods/04-fizzbuzz-challenge/script.js)
+
+> [05-iteration-array-methods/05-for-of-loop](./05-iteration-array-methods/05-for-of-loop/script.js)
+
+> [05-iteration-array-methods/06-for-in-loop](./05-iteration-array-methods/06-for-in-loop/script.js)
+
+> [05-iteration-array-methods/07-forEach](./05-iteration-array-methods/07-forEach/script.js)
+
+> [05-iteration-array-methods/08-filter](./05-iteration-array-methods/08-filter/script.js)
+
+> [05-iteration-array-methods/09-map](./05-iteration-array-methods/09-map/script.js)
+
+> [05-iteration-array-methods/10-reduce](./05-iteration-array-methods/10-reduce/script.js)
+
+[CHALLENGE](./05-iteration-array-methods/11-array-method-challenges/11-array-method-challenges.md)
+
+> [05-iteration-array-methods/10-reduce](./05-iteration-array-methods/11-array-method-challenges/script.js)
+
+# CHAPTER 6: DOM MANIPULATION
