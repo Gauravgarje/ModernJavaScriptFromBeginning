@@ -31,6 +31,5 @@ console.log(z); // Throw error
 
 // Shorthand If/Else
 if (x >= y)
-  console.log(`${x} is greater than or equal to ${y}`),
-    console.log('This is true');
+  console.log(`${x} is greater than or equal to ${y}`), console.log('This is true'); // runs both lines
 else console.log('This is false');

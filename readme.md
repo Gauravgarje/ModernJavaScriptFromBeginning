@@ -173,3 +173,25 @@ const person = {
 ---
 
 # CHAPTER 4: LOGIC AND CONTROL FLOW
+
+> [04-logic-control-flow/01-if-statements](./04-logic-control-flow/01-if-statements/script.js)
+
+> [04-logic-control-flow/02-else-if-nesting](./04-logic-control-flow/02-else-if-nesting/script.js)
+
+> [04-logic-control-flow/03-switches](./04-logic-control-flow/03-switches/script.js)
+
+[CHALLENGE](./04-logic-control-flow/04-calculator-challenge/04-calculator-challenge.md)
+
+> [04-logic-control-flow/04-calculator-challenge](./04-logic-control-flow/04-calculator-challenge/script.js)
+
+> [04-logic-control-flow/05-truthy-falsy](./04-logic-control-flow/05-truthy-falsy/script.js)
+
+> [04-logic-control-flow/06-logical-operators](./04-logic-control-flow/06-logical-operators/script.js)
+
+> [04-logic-control-flow/07-logical-assignment](./04-logic-control-flow/07-logical-assignment/script.js)
+
+> [04-logic-control-flow/08-ternary-operator](./04-logic-control-flow/08-ternary-operator/script.js)
+
+# CHAPTER 5: LOOPS AND HIGH ORDER ARRAY METHODS
+
+> [04-logic-control-flow/08-ternary-operator](.script.js)
